@@ -1,0 +1,129 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/Lambda", "Invocations", { "stat": "Sum", "label": "CreateShortUrl" }],
+          ["...", { "stat": "Sum", "label": "ResolveRedirect" }],
+          ["...", { "stat": "Sum", "label": "GetAnalytics" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "Lambda Invocations",
+        "yAxis": {
+          "left": {
+            "min": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/Lambda", "Errors", { "stat": "Sum", "label": "CreateShortUrl Errors" }],
+          ["...", { "stat": "Sum", "label": "ResolveRedirect Errors" }],
+          ["...", { "stat": "Sum", "label": "GetAnalytics Errors" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "Lambda Errors",
+        "yAxis": {
+          "left": {
+            "min": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/Lambda", "Duration", { "stat": "p50", "label": "CreateShortUrl p50" }],
+          ["...", { "stat": "p95", "label": "CreateShortUrl p95" }],
+          ["...", { "stat": "p50", "label": "ResolveRedirect p50" }],
+          ["...", { "stat": "p95", "label": "ResolveRedirect p95" }]
+        ],
+        "period": 300,
+        "stat": "Average",
+        "region": "us-east-1",
+        "title": "Lambda Duration (ms)",
+        "yAxis": {
+          "left": {
+            "min": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/ApiGateway", "Count", { "stat": "Sum" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "API Gateway Requests"
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/ApiGateway", "4XXError", { "stat": "Sum" }],
+          [".", "5XXError", { "stat": "Sum" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "API Gateway Errors"
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/ApiGateway", "Latency", { "stat": "Average" }],
+          ["...", { "stat": "p95" }]
+        ],
+        "period": 300,
+        "stat": "Average",
+        "region": "us-east-1",
+        "title": "API Gateway Latency"
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["UrlShortener", "LinkCreated", { "stat": "Sum" }],
+          [".", "RedirectSuccess", { "stat": "Sum" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "Business Metrics"
+      }
+    },
+    {
+      "type": "metric",
+      "properties": {
+        "metrics": [
+          ["AWS/DynamoDB", "ConsumedReadCapacityUnits", { "stat": "Sum" }],
+          [".", "ConsumedWriteCapacityUnits", { "stat": "Sum" }]
+        ],
+        "period": 300,
+        "stat": "Sum",
+        "region": "us-east-1",
+        "title": "DynamoDB Capacity Units"
+      }
+    }
+  ]
+}
+
+
+

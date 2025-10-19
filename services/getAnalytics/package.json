@@ -1,0 +1,23 @@
+{
+  "name": "@urlsa/get-analytics",
+  "version": "1.0.0",
+  "description": "Lambda handler for getting analytics",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@urlsa/lib": "file:../../packages/lib",
+    "@aws-sdk/client-dynamodb": "^3.450.0",
+    "@aws-sdk/lib-dynamodb": "^3.450.0",
+    "@aws-lambda-powertools/logger": "^1.17.0",
+    "@aws-lambda-powertools/tracer": "^1.17.0",
+    "@aws-lambda-powertools/metrics": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.130",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
